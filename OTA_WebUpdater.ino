@@ -4,8 +4,8 @@
 #include <Update.h>
 
 const char* host = "esp32";
-const char* ssid = "IQ";         // Enter your WiFi SSID
-const char* password = "69696969"; // Enter your WiFi Password
+const char* ssid = "YOUR_WIFI_SSID";         // Enter your WiFi SSID
+const char* password = "YOUR_WIFI_PASSWORD"; // Enter your WiFi Password
 
 // Secure Web Login Credentials
 const char* www_username = "admin";
